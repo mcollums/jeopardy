@@ -13,7 +13,7 @@ The objective was to run games as close to the real thing as possible, so other 
 
 ### Game Board
 
-![board1](/screens/board1.png?raw=true "Game Board")
+![board1](/screens/board1.png?raw=true "Game Board ")
 
 ![board2](/screens/board2.png?raw=true "Game Board")
 
